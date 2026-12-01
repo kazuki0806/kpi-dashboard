@@ -1,5 +1,5 @@
 {
-"generated_at":"2026-12-01 08:52",
+"generated_at":"2026-12-02 08:52",
 "target_monthly_sales":10000000,
 "metrics":[
 "scheduled",
@@ -1434,10 +1434,10 @@
 },
 "2026-11-20":{
 "scheduled":21,
-"seated":9,
+"seated":10,
 "handoff":1,
 "pre":1,
-"noshow":5,
+"noshow":4,
 "contracts":1,
 "sales":990000,
 "threads_contracts":0
@@ -1536,10 +1536,30 @@
 "scheduled":23,
 "seated":8,
 "handoff":1,
-"pre":2,
+"pre":3,
 "noshow":8,
-"contracts":2,
-"sales":990000,
+"contracts":3,
+"sales":2640000,
+"threads_contracts":0
+},
+"2026-12-01":{
+"scheduled":16,
+"seated":4,
+"handoff":0,
+"pre":1,
+"noshow":3,
+"contracts":0,
+"sales":0,
+"threads_contracts":0
+},
+"2026-12-02":{
+"scheduled":24,
+"seated":0,
+"handoff":0,
+"pre":0,
+"noshow":0,
+"contracts":0,
+"sales":0,
 "threads_contracts":0
 }
 }
