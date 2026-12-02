@@ -731,9 +731,21 @@
    "followers": 12,
    "blocks": 2,
    "targetedReaches": 10
+  },
+  {
+   "date": "2026-12-01",
+   "followers": 12,
+   "blocks": 2,
+   "targetedReaches": 10
+  },
+  {
+   "date": "2026-12-02",
+   "followers": 12,
+   "blocks": 3,
+   "targetedReaches": 9
   }
  ],
- "generated_at": "2026-12-01 20:41",
+ "generated_at": "2026-12-03 02:27",
  "basicId": "@822zkdxu",
  "displayName": "いけ｜高単価案件の個別相談"
 }
