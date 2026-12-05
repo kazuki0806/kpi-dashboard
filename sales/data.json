@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05 17:04",
+ "generated_at": "2026-12-05 17:08",
  "month": "2026-12",
  "sheetId": "11Vn_pnso3nmUjzZObJQHFNtffoEonOo_JGHoAZSncXU",
  "funnel": {
-  "アポ着座": 198,
+  "アポ着座": 199,
   "見込み着座": 26,
   "プレ着座": 3,
   "契約予定": 0,
@@ -193,7 +193,7 @@
   "営業タブに行が無い": []
  },
  "excluded": {
-  "アポ被り": 48
+  "アポ被り": 47
  },
  "unknownStatuses": {},
  "stages": [
@@ -253,7 +253,7 @@
  ],
  "tabRows": {
   "営業(CWトスアップ)": 190,
-  "営業(CW)": 8,
+  "営業(CW)": 9,
   "営業(threads)": 0
  }
 }
