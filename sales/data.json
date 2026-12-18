@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 08:01",
+ "generated_at": "2026-12-19 08:06",
  "month": "2026-12",
  "sheetId": "11Vn_pnso3nmUjzZObJQHFNtffoEonOo_JGHoAZSncXU",
  "funnel": {
@@ -341,5 +341,15 @@
   "営業(CW)": 22,
   "営業(threads)": 0
  },
- "unreadable": []
+ "unreadable": [],
+ "held": {
+  "since": "2026-12-19 08:06",
+  "reason": "フィルタ中の可能性",
+  "tabs": {
+   "営業(CWトスアップ)": [
+    543,
+    15
+   ]
+  }
+ }
 }
