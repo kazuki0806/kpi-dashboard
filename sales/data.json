@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 08:56",
+ "generated_at": "2026-12-19 09:01",
  "month": "2026-12",
  "sheetId": "11Vn_pnso3nmUjzZObJQHFNtffoEonOo_JGHoAZSncXU",
  "funnel": {
@@ -278,7 +278,7 @@
   "営業タブに行が無い": []
  },
  "excluded": {
-  "アポ被り": 131
+  "アポ被り": 132
  },
  "unknownStatuses": {},
  "stages": [
@@ -341,15 +341,5 @@
   "営業(CW)": 22,
   "営業(threads)": 0
  },
- "unreadable": [],
- "held": {
-  "since": "2026-12-19 08:56",
-  "reason": "フィルタ中の可能性",
-  "tabs": {
-   "営業(CWトスアップ)": [
-    543,
-    28
-   ]
-  }
- }
+ "unreadable": []
 }
