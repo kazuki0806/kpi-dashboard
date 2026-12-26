@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 11:36",
+ "generated_at": "2026-12-26 11:41",
  "month": "2026-12",
  "sheetId": "11Vn_pnso3nmUjzZObJQHFNtffoEonOo_JGHoAZSncXU",
  "funnel": {
@@ -364,7 +364,7 @@
   ]
  },
  "excluded": {
-  "アポ被り": 157
+  "アポ被り": 158
  },
  "unknownStatuses": {},
  "stages": [
