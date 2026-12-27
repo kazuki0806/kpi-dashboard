@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 15:36",
+ "generated_at": "2026-12-27 15:41",
  "month": "2026-12",
  "sheetId": "11Vn_pnso3nmUjzZObJQHFNtffoEonOo_JGHoAZSncXU",
  "funnel": {
@@ -316,10 +316,10 @@
    "course": "スタンダード(90万)",
    "yen": 900000,
    "kind": "CWトスアップ",
-   "lead": "",
-   "toss": "",
-   "closer": "",
-   "presenter": ""
+   "lead": "中島萌子",
+   "toss": "坂本遥渚",
+   "closer": "松本一彦",
+   "presenter": "松本一彦"
   }
  ],
  "check": {
