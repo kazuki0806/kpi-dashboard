@@ -1,5 +1,5 @@
 {
-"generated_at":"2026-12-28 23:36",
+"generated_at":"2026-12-29 07:01",
 "target_monthly_sales":10000000,
 "metrics":[
 "scheduled",
@@ -1818,6 +1818,16 @@
 "handoff":0,
 "pre":1,
 "noshow":2,
+"contracts":0,
+"sales":0,
+"threads_contracts":0
+},
+"2026-12-29":{
+"scheduled":22,
+"seated":0,
+"handoff":0,
+"pre":0,
+"noshow":0,
 "contracts":0,
 "sales":0,
 "threads_contracts":0
