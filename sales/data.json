@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 20:46",
+ "generated_at": "2026-12-29 20:51",
  "month": "2026-12",
  "sheetId": "11Vn_pnso3nmUjzZObJQHFNtffoEonOo_JGHoAZSncXU",
  "funnel": {
-  "アポ着座": 721,
+  "アポ着座": 722,
   "見込み着座": 93,
   "プレ着座": 25,
   "契約予定": 8,
@@ -456,7 +456,7 @@
   }
  ],
  "tabRows": {
-  "営業(CWトスアップ)": 698,
+  "営業(CWトスアップ)": 699,
   "営業(CW)": 23,
   "営業(threads)": 0
  },
