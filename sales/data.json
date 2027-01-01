@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 15:25",
+ "generated_at": "2027-01-01 15:30",
  "month": "2027-01",
  "sheetId": "10k-1FnFyx0R-4Yv9NPVFtDx3eR1weYLuH04fr4IzKa8",
  "funnel": {
@@ -169,7 +169,7 @@
   "営業タブに行が無い": []
  },
  "excluded": {
-  "アポ被り": 13
+  "アポ被り": 14
  },
  "unknownStatuses": {},
  "stages": [
